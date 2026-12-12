@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perk by UMIUS — Middle East Co-Partnership | Gulf Dream IT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">GD</span>
+        <span class="brand__name">Gulf Dream IT</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="solutions.html" class="nav-link">Solutions</a></li>
+          <li><a href="perk.html" class="nav-link active">Perk Loyalty</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html?solution=perk" class="btn btn--perk header-cta">Book Perk Demo</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="mono-tag mono-tag--perk">[02 / STRATEGIC CO-PARTNERSHIP • UMIUS CREATIVE INC. × GULF DREAM IT]</span>
+        <h1 class="page-header__title">Perk by UMIUS: Digital Loyalty Cards for Apple &amp; Google Wallet in the Middle East</h1>
+        <p class="page-header__subtitle">
+          Developed by UMIUS Creative Inc. (Canada) and delivered across the Gulf in partnership with Gulf Dream IT Solutions (Riyadh). Replace paper punch cards with branded smartphone wallet passes—no app download required.
+        </p>
+        <div class="hero-split__actions">
+          <a href="contact.html?solution=perk" class="btn btn--perk">Book a Regional Demo</a>
+          <a href="https://umiusperk.com/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">Visit Official Perk Platform →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paper vs Wallet Comparison Table -->
+    <section class="section">
+      <div class="container">
+        <span class="mono-tag">[REGIONAL OPPORTUNITY]</span>
+        <h2 class="section__title">Why Gulf Businesses Are Switching from Paper</h2>
+        <p class="section__lead">A direct operational comparison between traditional paper punch cards and Perk digital wallet passes.</p>
+
+        <table class="swiss-table">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Traditional Paper Punch Cards</th>
+              <th>Perk Digital Wallet Passes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Customer Retention</strong></td>
+              <td>Cards are lost, washed, or left at home.</td>
+              <td>Stays inside Apple Wallet &amp; Google Wallet at all times.</td>
+            </tr>
+            <tr>
+              <td><strong>Owner Visibility</strong></td>
+              <td>Zero visibility into visits or redemptions.</td>
+              <td>Unified dashboard tracking visits, rewards, and returning customers.</td>
+            </tr>
+            <tr>
+              <td><strong>Customer Reach</strong></td>
+              <td>No way to message customers between visits.</td>
+              <td>Direct lock-screen push notifications and 100m geo-alerts.</td>
+            </tr>
+            <tr>
+              <td><strong>Ongoing Print Cost</strong></td>
+              <td>Recurring printing, re-ordering, and replacement costs.</td>
+              <td>Zero ongoing print costs; update offers digitally anytime.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive 8-Card Wallet Simulator -->
+    <section class="section section--subtle">
+      <div class="container">
+        <span class="mono-tag mono-tag--perk">[INTERACTIVE 8-CARD SIMULATOR]</span>
+        <h2 class="section__title">8 Versatile Wallet Pass Formats</h2>
+        <p class="section__lead">Select a format below to preview the live Apple Wallet / Google Wallet pass experience and SAR use case.</p>
+
+        <div class="pill-bar" id="perkSimulatorTabs">
+          <button class="pill-btn pill-btn--perk active" data-format="stamp">Stamp</button>
+          <button class="pill-btn pill-btn--perk" data-format="reward">Reward (Points)</button>
+          <button class="pill-btn pill-btn--perk" data-format="membership">Membership</button>
+          <button class="pill-btn pill-btn--perk" data-format="discount">Discount</button>
+          <button class="pill-btn pill-btn--perk" data-format="cashback">Cashback</button>
+          <button class="pill-btn pill-btn--perk" data-format="coupon">Coupon</button>
+          <button class="pill-btn pill-btn--perk" data-format="multipass">Multipass</button>
+          <button class="pill-btn pill-btn--perk" data-format="gift">Gift Card</button>
+        </div>
+
+        <div class="grid-2" style="align-items:center;">
+          <div class="card" id="perkFormatDetails">
+            <!-- Populated by app.js -->
+          </div>
+          <div class="wallet-pass" id="perkWalletPreview">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 Platform Capabilities Grid -->
+    <section class="section">
+      <div class="container">
+        <span class="mono-tag">[PLATFORM CAPABILITIES]</span>
+        <h2 class="section__title">Built for Counter Speed &amp; Retention</h2>
+        <div class="grid-3" style="margin-top:28px;">
+          <div class="card"><h3 class="card__title">Wallet-Based Cards</h3><p class="card__desc">Branded cards in Apple Wallet &amp; Google Wallet; zero app downloads for customers.</p></div>
+          <div class="card"><h3 class="card__title">1-Day Quick Set-Up</h3><p class="card__desc">Customize with your brand logo, colors, and reward rules—launch within a single day.</p></div>
+          <div class="card"><h3 class="card__title">QR / Link Sign-Up</h3><p class="card__desc">Customers join in seconds via counter QR code, printed code, or SMS/WhatsApp link.</p></div>
+          <div class="card"><h3 class="card__title">Browser-Based Staff Scanner</h3><p class="card__desc">Staff scan cards using any phone browser with individual logins so every stamp is traceable.</p></div>
+          <div class="card"><h3 class="card__title">100m Nearby Location Alerts</h3><p class="card__desc">Automated location-based reminders when customers are near your store (iPhone &amp; Android).</p></div>
+          <div class="card"><h3 class="card__title">Targeted Push Messaging</h3><p class="card__desc">Send lock-screen messages to all customers, a targeted segment, or an individual customer.</p></div>
+          <div class="card"><h3 class="card__title">Retention Analytics</h3><p class="card__desc">Monitor visits and redemptions, and automatically re-engage customers who stopped visiting.</p></div>
+          <div class="card"><h3 class="card__title">Referrals &amp; Birthday Rewards</h3><p class="card__desc">Drive organic word-of-mouth with customer referrals and automated birthday rewards.</p></div>
+          <div class="card"><h3 class="card__title">Customer Balance Import</h3><p class="card__desc">Migrate existing customer lists and reward balances so no one loses their progress.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POS & ERP Co-Existence + Gulf Dream IT's 5-Step Regional Role -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <span class="mono-tag">[POS &amp; ERP CO-EXISTENCE]</span>
+            <h3 class="card__title">Works Alongside Your Existing Till &amp; ERP</h3>
+            <p class="card__desc" style="margin-bottom:14px;">
+              Perk runs right alongside your existing till or POS—your POS handles payments and orders while Perk handles rewards, messaging, and loyalty reporting, with zero hardware installation or complex wiring required.
+            </p>
+            <p class="card__desc">
+              <strong>Enterprise ERP Alignment:</strong> For larger organizations, Gulf Dream IT assesses how loyalty data fits alongside <strong>Microsoft Dynamics 365, Odoo, and Zoho</strong>, advising on reporting and process alignment (with deeper custom integrations scoped directly with the UMIUS engineering team).
+            </p>
+            <div style="margin-top:20px; display:flex; flex-wrap:wrap; gap:8px;">
+              <span class="status-pill status-pill--perk">Arabic / English Bilingual</span>
+              <span class="status-pill status-pill--perk">SAR / AED Local Currency</span>
+              <span class="status-pill status-pill--perk">Saudi PDPL Aligned</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="mono-tag">[GULF DREAM IT REGIONAL ROLE]</span>
+            <h3 class="card__title">5-Step Middle East Delivery</h3>
+            <ul style="display:flex; flex-direction:column; gap:12px; margin-top:14px; font-size:0.9375rem; color:var(--ink-secondary);">
+              <li><strong>1. Local Engagement &amp; Demos:</strong> Live in-person and online demos across the Gulf.</li>
+              <li><strong>2. End-to-End Onboarding:</strong> Card design, reward rules, and counter staff training.</li>
+              <li><strong>3. Customer Migration:</strong> Smoothly transferring legacy loyalty members and balances.</li>
+              <li><strong>4. Systems Advice:</strong> Aligning Perk workflows with POS, ERP, and management reporting.</li>
+              <li><strong>5. First-Line Gulf Support:</strong> Dedicated local contact, escalating engineering queries to UMIUS.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Partner Contacts -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="card">
+            <span class="mono-tag">[MIDDLE EAST PARTNER]</span>
+            <h3 class="card__title">Gulf Dream IT Solutions</h3>
+            <p class="card__desc">Phone: +966 53 329 8032<br/>Email: sales1@gulfdreamit.com<br/>P.O. BOX: 12628, Al Murraba, Riyadh, KSA</p>
+          </div>
+          <div class="card">
+            <span class="mono-tag">[TECHNOLOGY PARTNER]</span>
+            <h3 class="card__title">Perk by UMIUS Creative Inc.</h3>
+            <p class="card__desc">Email: hello@umiusperk.com<br/>Phone: +1 902 329 3133<br/>Dartmouth, NS, Canada • <a href="https://umiusperk.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent-perk); font-weight:600;">umiusperk.com</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 Gulf Dream IT. All Rights Reserved.</div>
+        <div>Official Middle East Co-Partner for <a href="https://umiusperk.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent-perk); font-weight:600;">UMIUS Perk</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

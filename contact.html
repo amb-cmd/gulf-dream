@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Book a Consultation — Gulf Dream IT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">GD</span>
+        <span class="brand__name">Gulf Dream IT</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="solutions.html" class="nav-link">Solutions</a></li>
+          <li><a href="perk.html" class="nav-link">Perk Loyalty</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn--primary header-cta">Book Consultation</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="mono-tag">[05 / CONSULTATION &amp; RIYADH OFFICE]</span>
+        <h1 class="page-header__title">Book a Technical Consultation</h1>
+        <p class="page-header__subtitle">
+          Connect with Gulf Dream IT's certified Microsoft Dynamics consultants or our Umius Perk Middle East loyalty desk.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div style="display:flex; flex-direction:column; gap:20px;">
+            <div class="card">
+              <span class="mono-tag">[RIYADH HEADQUARTERS]</span>
+              <h2 class="card__title">Gulf Dream IT Solutions</h2>
+              <p class="card__desc" style="margin-top:10px;">
+                <strong>Phone:</strong> +966 53 329 8032<br/>
+                <strong>Email:</strong> sales1@gulfdreamit.com<br/>
+                <strong>Address:</strong> P.O. BOX: 12628, Al Murraba, Riyadh, Kingdom of Saudi Arabia (KSA)<br/>
+                <strong>Hours:</strong> Saturday – Thursday: 8:00 AM – 5:00 PM
+              </p>
+            </div>
+
+            <div class="card">
+              <span class="mono-tag mono-tag--perk">[UMIUS PERK CO-PARTNERSHIP DESK]</span>
+              <h3 class="card__title">Digital Loyalty Inquiries</h3>
+              <p class="card__desc" style="margin-top:8px;">
+                Regional demos, onboarding, and staff training are delivered by Gulf Dream IT in partnership with UMIUS Creative Inc. (Canada).<br/>
+                <strong>Platform:</strong> <a href="https://umiusperk.com/" target="_blank" rel="noopener noreferrer" style="color:var(--accent-perk); font-weight:600;">umiusperk.com</a>
+              </p>
+            </div>
+          </div>
+
+          <form class="card" id="consultationForm">
+            <span class="mono-tag">[REQUEST FORM]</span>
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name</label>
+              <input class="form-control" type="text" id="fullName" required placeholder="Ahmed Al-Mansour" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="workEmail">Work Email</label>
+              <input class="form-control" type="email" id="workEmail" required placeholder="ahmed@company.com" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number</label>
+              <input class="form-control" type="tel" id="phone" required placeholder="+966 5X XXX XXXX" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="solution">Solution of Interest</label>
+              <select class="form-control" id="solution" required>
+                <option value="Microsoft Dynamics 365">Microsoft Dynamics 365</option>
+                <option value="Finance & Operations">Finance &amp; Operations</option>
+                <option value="Retail / AX / GP">Retail / AX / GP</option>
+                <option value="Power BI & CRM">Power BI &amp; CRM</option>
+                <option value="System Audit & Support">System Audit &amp; Support</option>
+                <option value="Perk by UMIUS Digital Loyalty">Perk by UMIUS Digital Loyalty</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your ERP or digital loyalty requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary" style="width:100%;">Request Consultation</button>
+            <p id="formFeedback" style="margin-top:12px; font-size:0.875rem; color:var(--accent-perk); font-weight:600; display:none;">
+              Thank you. Your consultation request has been received by our Riyadh team.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 Gulf Dream IT. All Rights Reserved.</div>
+        <div>Riyadh, KSA • +966 53 329 8032 • sales1@gulfdreamit.com</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

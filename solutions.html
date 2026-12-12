@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solutions | Microsoft Dynamics 365 &amp; ERP — Gulf Dream IT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">GD</span>
+        <span class="brand__name">Gulf Dream IT</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="solutions.html" class="nav-link active">Solutions</a></li>
+          <li><a href="perk.html" class="nav-link">Perk Loyalty</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="contact.html" class="btn btn--primary header-cta">Book Consultation</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="mono-tag">[01 / ENTERPRISE PLATFORMS]</span>
+        <h1 class="page-header__title">Microsoft Dynamics 365 &amp; ERP Ecosystem</h1>
+        <p class="page-header__subtitle">
+          Unified cloud ERP, financial governance, business intelligence, and ZATCA E-Invoice compliance—engineered for organizations across Saudi Arabia and the Gulf.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="pill-bar" id="solutionTabs">
+          <button class="pill-btn active" data-sol="d365">Dynamics 365 Core</button>
+          <button class="pill-btn" data-sol="fo">Finance &amp; Operations</button>
+          <button class="pill-btn" data-sol="retail">Dynamics 365 Retail</button>
+          <button class="pill-btn" data-sol="project">Project Operations</button>
+          <button class="pill-btn" data-sol="axgp">Dynamics AX &amp; GP</button>
+          <button class="pill-btn" data-sol="crmbi">CRM &amp; Power BI</button>
+          <button class="pill-btn" data-sol="odoozoho">Odoo &amp; Zoho Alignment</button>
+        </div>
+
+        <div class="card" id="solutionPanel" style="padding:36px;">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--subtle">
+      <div class="container">
+        <span class="mono-tag">[CAPABILITY MATRIX]</span>
+        <h2 class="section__title">Core Platform Capabilities</h2>
+        <div class="grid-3" style="margin-top:28px;">
+          <div class="card">
+            <h3 class="card__title">Marketing Automation</h3>
+            <p class="card__desc">Plan, automate, and execute multi-channel campaigns from a single integrated platform.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Custom Role-Based Dashboards</h3>
+            <p class="card__desc">Display real-time KPIs tailored to executives, finance controllers, and operations leads.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Detailed &amp; Custom Reporting</h3>
+            <p class="card__desc">Generate granular, cross-departmental financial and operational reports across entities.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">Tailored Workflows</h3>
+            <p class="card__desc">Engineer automated approval chains and business rules mapped to your exact governance.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">System Reviewing &amp; Restoration</h3>
+            <p class="card__desc">Comprehensive process and code audits to rescue and restore troubled ERP implementations.</p>
+          </div>
+          <div class="card">
+            <h3 class="card__title">ZATCA E-Invoice Compliance</h3>
+            <p class="card__desc">Seamless regulatory compliance integrated directly into your billing and procurement workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>© 2026 Gulf Dream IT. All Rights Reserved.</div>
+        <div>Riyadh, KSA • +966 53 329 8032 • sales1@gulfdreamit.com</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
